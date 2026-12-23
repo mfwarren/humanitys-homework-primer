@@ -1,7 +1,0 @@
-phase,item,colour,shape,accept,feedback
-demonstration,A,blue,square,yes,Show the two features together.
-demonstration,B,red,circle,no,Which feature matters?
-diagnostic,C,red,square,yes,Compare A and C. What changed and what stayed the same?
-diagnostic,D,blue,circle,no,Compare B with D.
-practice,E,green,square,yes,Try without hints.
-practice,F,yellow,triangle,no,Explain your rule in your own words.

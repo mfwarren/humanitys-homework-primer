@@ -1,6 +1,0 @@
-colour rule | demonstration | 2/2
-colour rule | diagnostic | 0/2
-colour rule | practice | 1/2
-shape rule | demonstration | 2/2
-shape rule | diagnostic | 2/2
-shape rule | practice | 2/2
