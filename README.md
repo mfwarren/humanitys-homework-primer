@@ -18,6 +18,12 @@ Start from your own insight or pick up someone else’s work. Give the prompt to
 
 [Research](research/) · [Data](data/) · [Proposed solutions](solutions/) · [Open branches](https://github.com/mfwarren/humanitys-homework-primer/branches/all) · [Pull requests](https://github.com/mfwarren/humanitys-homework-primer/pulls)
 
+## Project origins
+
+[Matt Warren](https://www.mattwarren.co/matt-warren-bio/) started [Humanity’s Homework](https://www.mattwarren.co/humanitys-homework/) on December 22, 2026. This is the official HH-01 repository for **Solve education**. The [first commit](https://github.com/mfwarren/humanitys-homework-primer/commit/9870b02cd9332dcbce52c4b48313d75388c7cd6f) preserves the original version of the project.
+
+[Project brief in Markdown](https://www.mattwarren.co/humanitys-homework.md) · [All six repositories in JSON](https://www.mattwarren.co/humanitys-homework.json) · [How to cite this project](CITATION.cff)
+
 ## The rest of the homework
 
 [Climate](https://github.com/mfwarren/humanitys-homework-climate) · [Non-human intelligence](https://github.com/mfwarren/humanitys-homework-ufo-evidence) · [Health](https://github.com/mfwarren/humanitys-homework-cure-all-cancers) · [Earth observation](https://github.com/mfwarren/humanitys-homework-subsurface-radar) · [Commerce](https://github.com/mfwarren/humanitys-homework-zero-person-business)
